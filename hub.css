@@ -1,7 +1,7 @@
 /* Research-hub layout for the homepage and research page */
-/* Palette inspired by Wassily Kandinsky: cobalt blue, cadmium yellow, crimson red, emerald green */
-:root{--bg:#F8F5EE;--fg:#141414;--soft:#5E5B54;--line:#E8E1D2;--tile:#FFFFFF;--accent:#2A48B0;--accent2:#C23A45;--k-blue:#2A48B0;--k-yellow:#E3A817;--k-red:#C23A45;--k-green:#2E8B62}
-@media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#F3F0E8;--soft:#AAA69C;--line:#2E2C28;--tile:#1C1B19;--accent:#8EA6F0;--accent2:#EE7A84;--k-blue:#8EA6F0;--k-yellow:#F0C64A;--k-red:#EE7A84;--k-green:#5EC796;color-scheme:dark}}
+/* Palette sampled from Wassily Kandinsky, Yellow-Red-Blue (1925): violet, yellow, red, cobalt blue */
+:root{--bg:#F8F4E6;--fg:#141414;--soft:#5E5B54;--line:#E8E1D2;--tile:#FFFFFF;--accent:#1F3F9F;--accent2:#C0213A;--k-blue:#1F3F9F;--k-yellow:#EDC22B;--k-red:#C0213A;--k-green:#6E5BC1;--k-violet:#6E5BC1}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#F3F0E8;--soft:#AAA69C;--line:#2E2C28;--tile:#1C1B19;--accent:#8FA8F5;--accent2:#F0707F;--k-blue:#8FA8F5;--k-yellow:#F2D04F;--k-red:#F0707F;--k-green:#A897F0;color-scheme:dark}}
 *{box-sizing:border-box}
 body.hub{margin:0;background:var(--bg);color:var(--fg);font-family:"Jost",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55}
 .hub a{color:inherit}

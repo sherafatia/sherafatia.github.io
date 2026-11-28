@@ -1,7 +1,7 @@
 /* Sherafati Lab page: four vibrant colors inspired by Wassily Kandinsky */
-body.lab{--ink:#141414;--indigo:#2A48B0;--teal:#C23A45;--mist:#F0EBE0;--glow:#FFF3C4;--card:#FFFFFF;--line:#E8E1D2;--soft:#5E5B54;
+body.lab{--ink:#141414;--indigo:#1F3F9F;--teal:#C0213A;--mist:#EFEAF2;--glow:#FFF3C4;--card:#FFFFFF;--line:#E8E1D2;--soft:#5E5B54;
   background:var(--bg)}
-@media (prefers-color-scheme:dark){body.lab{--ink:#F3F0E8;--indigo:#8EA6F0;--teal:#EE7A84;--mist:#1F1D1A;--glow:#2A2410;--card:#1C1B19;--line:#2E2C28;--soft:#AAA69C}}
+@media (prefers-color-scheme:dark){body.lab{--ink:#F3F0E8;--indigo:#8FA8F5;--teal:#F0707F;--mist:#1F1D1A;--glow:#2A2410;--card:#1C1B19;--line:#2E2C28;--soft:#AAA69C}}
 .lab main{display:grid;gap:64px}
 .lab h2.big{font-family:"Jost",system-ui,sans-serif;font-weight:600;font-size:clamp(26px,3.6vw,36px);letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 8px;line-height:1.15}
 .lab .sub{color:var(--soft);margin:0 0 22px;max-width:62ch;font-size:18px}
@@ -12,7 +12,7 @@ body.lab{--ink:#141414;--indigo:#2A48B0;--teal:#C23A45;--mist:#F0EBE0;--glow:#FF
 @media (max-width:760px){.l-hero{grid-template-columns:1fr}}
 .l-hero .brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--indigo);font-size:15px;letter-spacing:.02em}
 .l-hero .brand i{width:26px;height:26px;border-radius:50%;background:conic-gradient(var(--k-green) 0 25%,var(--k-yellow) 0 50%,var(--k-red) 0 75%,var(--k-blue) 0);display:block}
-.l-hero h1{font-family:"Jost",system-ui,sans-serif;font-weight:600;font-size:clamp(30px,4.3vw,48px);line-height:1.08;margin:14px 0 16px;color:var(--ink);letter-spacing:-.01em;overflow-wrap:break-word}
+.l-hero h1{font-family:"Jost",system-ui,sans-serif;font-weight:600;font-size:clamp(30px,4vw,44px);line-height:1.08;margin:14px 0 16px;color:var(--ink);letter-spacing:-.01em;overflow-wrap:break-word}
 .l-hero h1 sup{font-size:.48em;vertical-align:.85em;line-height:0;margin:0 .06em 0 .02em}
 .l-hero h1 em{font-style:normal;color:var(--k-blue);text-decoration:underline;text-decoration-color:var(--k-yellow);text-decoration-thickness:.09em;text-underline-offset:.14em}
 .l-hero p{margin:0 0 12px;font-size:19px;color:var(--soft);max-width:52ch}
@@ -48,7 +48,7 @@ body.lab{--ink:#141414;--indigo:#2A48B0;--teal:#C23A45;--mist:#F0EBE0;--glow:#FF
 .season span{color:var(--soft);font-size:14.5px}
 .season.next{box-shadow:0 0 0 2px var(--c)}
 .season .tag{position:absolute;top:16px;right:14px;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--c);color:#fff}
-.sp{--c:var(--k-green)}.su{--c:#C99300}.fa{--c:var(--k-red)}.wi{--c:var(--k-blue)}
+.sp{--c:var(--k-green)}.su{--c:#C29A00}.fa{--c:var(--k-red)}.wi{--c:var(--k-blue)}
 @media (prefers-color-scheme:dark){.sp{--c:var(--k-green)}.su{--c:var(--k-yellow)}.fa{--c:var(--k-red)}.wi{--c:var(--k-blue)}.season .tag{color:#111}}
 
 /* Steps */
@@ -105,11 +105,11 @@ body.lab{--ink:#141414;--indigo:#2A48B0;--teal:#C23A45;--mist:#F0EBE0;--glow:#FF
 
 .l-stat{border-top:5px solid var(--kc)}
 .l-stat:nth-child(1){--kc:var(--k-green)}.l-stat:nth-child(2){--kc:var(--k-yellow)}.l-stat:nth-child(3){--kc:var(--k-red)}.l-stat:nth-child(4){--kc:var(--k-blue)}
-.l-stat:nth-child(2) b{color:#A87A00}
+.l-stat:nth-child(2) b{color:#9A7400}
 @media (prefers-color-scheme:dark){.l-stat:nth-child(2) b{color:var(--k-yellow)}}
 .l-step:nth-child(1) .n{background:var(--k-green)}.l-step:nth-child(2) .n{background:var(--k-yellow);color:#141414}.l-step:nth-child(3) .n{background:var(--k-red)}
 .feat:nth-child(4n+1) .ic{color:var(--k-green);background:color-mix(in srgb,var(--k-green) 13%,transparent)}
-.feat:nth-child(4n+2) .ic{color:#A87A00;background:color-mix(in srgb,var(--k-yellow) 22%,transparent)}
+.feat:nth-child(4n+2) .ic{color:#9A7400;background:color-mix(in srgb,var(--k-yellow) 22%,transparent)}
 .feat:nth-child(4n+3) .ic{color:var(--k-red);background:color-mix(in srgb,var(--k-red) 12%,transparent)}
 .feat:nth-child(4n) .ic{color:var(--k-blue);background:color-mix(in srgb,var(--k-blue) 12%,transparent)}
 .lab h2.big{font-weight:500;letter-spacing:-.01em}
@@ -121,3 +121,11 @@ body.lab{--ink:#141414;--indigo:#2A48B0;--teal:#C23A45;--mist:#F0EBE0;--glow:#FF
 .community{background:color-mix(in srgb,var(--k-green) 12%,var(--bg))}
 .l-btn.teal{background:var(--k-green)}
 @media (max-width:520px){.l-stat b{font-size:30px}.l-stat{padding:14px}}
+
+/* Hero painting: Kandinsky, Yellow-Red-Blue (1925) */
+.l-hero{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);background:linear-gradient(160deg,#F1ECF8 0%,var(--bg) 55%,#FBF3D6 100%)}
+@media (prefers-color-scheme:dark){.l-hero{background:linear-gradient(160deg,#1D1A2A,var(--bg) 60%,#272210)}}
+@media (max-width:860px){.l-hero{grid-template-columns:1fr}}
+.l-paint{margin:0;display:grid;gap:8px}
+.l-paint img{width:100%;height:auto;border-radius:6px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px rgba(40,30,80,.18);background:#eee}
+.l-paint figcaption{font-size:12.5px;color:var(--soft);line-height:1.4}
