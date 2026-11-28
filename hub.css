@@ -1,6 +1,6 @@
 /* Research-hub layout for the homepage and research page */
 /* Palette sampled from Wassily Kandinsky, Yellow-Red-Blue (1925): violet, yellow, red, cobalt blue */
-:root{--bg:#F8F4E6;--fg:#141414;--soft:#5E5B54;--line:#E8E1D2;--tile:#FFFFFF;--accent:#1F3F9F;--accent2:#C0213A;--k-blue:#1F3F9F;--k-yellow:#EDC22B;--k-red:#C0213A;--k-green:#6E5BC1;--k-violet:#6E5BC1}
+:root{--bg:#FFFFFF;--fg:#141414;--soft:#585D58;--line:#E6E8E3;--tile:#FFFFFF;--accent:#24418F;--accent2:#B3243A;--k-blue:#24418F;--k-yellow:#E2C744;--k-red:#B3243A;--k-green:#7C74B8;--k-violet:#7C74B8}
 @media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#F3F0E8;--soft:#AAA69C;--line:#2E2C28;--tile:#1C1B19;--accent:#8FA8F5;--accent2:#F0707F;--k-blue:#8FA8F5;--k-yellow:#F2D04F;--k-red:#F0707F;--k-green:#A897F0;color-scheme:dark}}
 *{box-sizing:border-box}
 body.hub{margin:0;background:var(--bg);color:var(--fg);font-family:"Jost",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55}
