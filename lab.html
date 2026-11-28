@@ -27,9 +27,9 @@
     <main style="display:grid;gap:44px">
         <section class="lab-hero">
             <div class="kick">Sherafati Lab · a Sherafati Research program</div>
-            <h1>Do real research. Write a real paper.</h1>
-            <p>A 12-week, one-on-one research program in neuroscience and AI, led by Dr. Arefeh Sherafati. You work with real brain data and finish with a paper you're proud to submit.</p>
-            <a class="btn" href="#apply">Apply for Spring 2027 · 3 places</a>
+            <h1>Join my lab for one semester.</h1>
+            <p>Do real research and write a real paper. Each semester is 12 weeks, one-on-one with Dr. Arefeh Sherafati, working with real brain data in neuroscience and AI.</p>
+            <a class="btn" href="#apply">Apply now · next semester starts January 11</a>
         </section>
 
         <section class="stats" aria-label="Track record">
@@ -37,6 +37,17 @@
             <div class="stat"><b>9</b><span>completed papers</span></div>
             <div class="stat"><b>5.0</b><span>rating from student reviews</span></div>
             <div class="stat"><b>3+</b><span>years mentoring with leading research programs</span></div>
+        </section>
+
+        <section>
+            <h2>Semesters</h2>
+            <div class="steps">
+                <div class="step"><small>Winter 2027</small><b>Jan 11 – Apr 4</b><span>Apply by Dec 28</span></div>
+                <div class="step"><small>Spring 2027</small><b>Mar 29 – Jun 20</b><span>Apply by Mar 15</span></div>
+                <div class="step"><small>Summer 2027</small><b>Jun 21 – Sep 12</b><span>Apply by Jun 7</span></div>
+                <div class="step"><small>Fall 2027</small><b>Sep 13 – Dec 5</b><span>Apply by Aug 30</span></div>
+            </div>
+            <p style="margin:12px 0 0;color:var(--soft);font-size:15px">Each semester has only a few places.</p>
         </section>
 
         <section>
@@ -54,7 +65,7 @@
             <ul class="diff">
                 <li><b>One scientist, every session</b><span>You work directly with Dr. Sherafati, a physicist and neuroscientist with a PhD and over a decade of research.</span></li>
                 <li><b>Real data, not just reading</b><span>Projects use open datasets from places like the Allen Institute, OpenNeuro and DANDI.</span></li>
-                <li><b>A small lab</b><span>Only a few students each term, so every project gets real attention.</span></li>
+                <li><b>A small lab</b><span>Only a few students each semester, so every project gets real attention.</span></li>
                 <li><b>Support after the paper</b><span>Help choosing a journal, science fair or conference, and a recommendation letter.</span></li>
             </ul>
         </section>
@@ -75,13 +86,13 @@
             <h2>Questions</h2>
             <details><summary>Who is it for?</summary><p>Motivated high school and college students curious about the brain, medicine or AI. No research experience is needed.</p></details>
             <details><summary>Do I need to know how to code?</summary><p>No. You'll learn the Python you need during the program.</p></details>
-            <details><summary>How much time does it take?</summary><p>One hour-long online session each week, plus about 3–5 hours of your own work.</p></details>
+            <details><summary>How much time does it take?</summary><p>One semester is 12 weeks: one hour-long online session each week, plus about 3–5 hours of your own work.</p></details>
             <details><summary>How much does it cost?</summary><p>Tuition is shared on your free 20-minute call, along with which format fits you best.</p></details>
             <details><summary>Will my paper be published?</summary><p>No one can promise publication, but every student finishes a complete paper, and I help you choose the right journal, fair or conference and prepare your submission.</p></details>
         </section>
 
         <section class="apply" id="apply">
-            <h2>Apply for Spring 2027</h2>
+            <h2>Apply to join the lab</h2>
             <p class="soft" style="margin:0;color:var(--soft)">Tell me a little about yourself. I'll reply within a few days to set up a free 20-minute call.</p>
             <form id="apply-form">
                 <input type="hidden" name="access_key" value="60318525-8058-4dd7-b86d-9e64a7edf87e">
@@ -90,6 +101,7 @@
                 <label>Student name<input type="text" id="sname" name="Student name" required></label>
                 <label>Email<input type="email" id="semail" name="email" required></label>
                 <label>Grade<select id="grade" name="Grade" required><option value="">Choose…</option><option>9</option><option>10</option><option>11</option><option>12</option><option>College</option><option>Other</option></select></label>
+                <label>Semester<select id="term" name="Semester" required><option value="">Choose…</option><option>Winter 2027 (Jan 11 – Apr 4)</option><option>Spring 2027 (Mar 29 – Jun 20)</option><option>Summer 2027 (Jun 21 – Sep 12)</option><option>Fall 2027 (Sep 13 – Dec 5)</option></select></label>
                 <label>Parent email (optional)<input type="email" id="pemail" name="Parent email"></label>
                 <label class="full">What are you curious about?<textarea id="interest" name="Interests" required placeholder="A topic, a question, or a class that got you thinking"></textarea></label>
                 <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
