@@ -1,6 +1,6 @@
 /* Research-hub layout for the homepage and research page */
-:root{--bg:#FFFFFF;--fg:#1B1B1F;--soft:#666A73;--line:#E3E3E8;--tile:#F7F7F9;--accent:#4A47A0;--accent2:#C2410C}
-@media (prefers-color-scheme:dark){:root{--bg:#121216;--fg:#EDEDF2;--soft:#A2A5AE;--line:#2A2A32;--tile:#1B1B22;--accent:#A5A2F2;--accent2:#F59E6B;color-scheme:dark}}
+:root{--bg:#FFFFFF;--fg:#1B1B1F;--soft:#666A73;--line:#E3E3E8;--tile:#F7F7F9;--accent:#4A47A0;--accent2:#0E7C86}
+@media (prefers-color-scheme:dark){:root{--bg:#121216;--fg:#EDEDF2;--soft:#A2A5AE;--line:#2A2A32;--tile:#1B1B22;--accent:#A5A2F2;--accent2:#5FD4D0;color-scheme:dark}}
 *{box-sizing:border-box}
 body.hub{margin:0;background:var(--bg);color:var(--fg);font-family:"Source Sans 3",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55}
 .hub a{color:inherit}
