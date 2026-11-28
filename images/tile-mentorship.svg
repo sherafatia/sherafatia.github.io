@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A student research paper with a brain figure">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F4FD8"/><stop offset="1" stop-color="#11A05A"/></linearGradient></defs>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A48B0"/><stop offset="1" stop-color="#2E8B62"/></linearGradient></defs>
   <rect width="400" height="260" fill="url(#g)"/>
   <g transform="rotate(-6 200 130)">
     <rect x="138" y="34" width="150" height="200" rx="4" fill="#ffffff" opacity=".55"/>
@@ -10,7 +10,7 @@
   <rect x="138" y="76" width="70" height="5" rx="2" fill="#9A9AA6"/>
   <g fill="#C9C9D3"><rect x="138" y="92" width="124" height="4" rx="2"/><rect x="138" y="101" width="118" height="4" rx="2"/><rect x="138" y="110" width="124" height="4" rx="2"/><rect x="138" y="119" width="90" height="4" rx="2"/></g>
   <rect x="138" y="132" width="124" height="62" rx="3" fill="#EEF0F6"/>
-  <path d="M158 178 C158 150 182 142 200 146 C214 138 240 146 242 166 C246 180 232 188 220 186 C210 192 188 192 178 186 C166 188 158 184 158 178Z" fill="#D7263D" opacity=".9"/>
-  <circle cx="190" cy="164" r="7" fill="#F2B705"/><circle cx="222" cy="160" r="5" fill="#F2B705" opacity=".8"/>
+  <path d="M158 178 C158 150 182 142 200 146 C214 138 240 146 242 166 C246 180 232 188 220 186 C210 192 188 192 178 186 C166 188 158 184 158 178Z" fill="#C23A45" opacity=".9"/>
+  <circle cx="190" cy="164" r="7" fill="#E3A817"/><circle cx="222" cy="160" r="5" fill="#E3A817" opacity=".8"/>
   <g fill="#C9C9D3"><rect x="138" y="204" width="124" height="4" rx="2"/><rect x="138" y="213" width="104" height="4" rx="2"/></g>
 </svg>
