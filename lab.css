@@ -150,4 +150,9 @@ body.lab{--ink:#141414;--indigo:#24418F;--teal:#B23A48;--mist:#F3F7EE;--glow:#EE
 .story p{margin:0 0 14px;font-size:18px;line-height:1.65;color:var(--ink);max-width:62ch}
 .story blockquote{margin:18px 0;padding-left:16px;border-left:2px solid var(--k-green);font-size:20px;font-style:italic;color:var(--soft)}
 .story .more{color:var(--k-blue);font-weight:500;text-decoration:none;border-bottom:1px solid currentColor}
-.fa{--c:#8F6400}.l-stat:nth-child(3) b{color:#8F6400}@media (prefers-color-scheme:dark){.fa{--c:#F0C24E}.l-stat:nth-child(3) b{color:#F0C24E}}
+.fa{--c:var(--k-red)}.l-stat:nth-child(3) b{color:var(--ink)}@media (prefers-color-scheme:dark){.fa{--c:#FFD43B}.l-stat:nth-child(3) b{color:#FFD43B}}
+/* Cadmium yellow: fills only, dark text for legibility */
+.fa .ic{background:var(--k-red) !important}.fa .ic svg{color:#141414 !important}
+.fa small{color:var(--ink)}
+.l-step:nth-child(3) .n{color:#141414}
+.feat:nth-child(4n+3) .ic{color:#141414 !important;background:var(--k-red) !important}
