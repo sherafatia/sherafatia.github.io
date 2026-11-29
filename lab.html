@@ -28,17 +28,29 @@
     </header>
 
     <main>
-        <section class="q-hero">
-            <figure class="q-fig">
-                <img src="images/kandinsky-yellow-red-blue.jpg" width="1400" height="883" alt="Yellow-Red-Blue, a 1925 abstract painting by Wassily Kandinsky: a glowing yellow rectangle on the left, a deep blue circle on the right, and red, violet and black shapes and lines between them">
+        <section class="p-hero">
+            <figure class="p-band">
+                <img src="images/kandinsky-yellow-red-blue.jpg" width="1400" height="883" alt="Yellow-Red-Blue, a 1925 abstract painting by Wassily Kandinsky">
                 <figcaption>Wassily Kandinsky, <i>Yellow-Red-Blue</i>, 1925. Centre Pompidou, Paris</figcaption>
             </figure>
-            <div class="q-text">
-                <h1 class="q-title">Sherafati Lab</h1>
-                <p class="q-kick">Semester-long research internships</p>
-                <p class="q-deck">Be part of something better. Join my lab for one semester, and a community of science and research lovers for life.</p>
-                <div class="l-cta"><a class="l-btn" href="#apply">Apply now</a><a class="l-btn ghost" href="#community">Join my lab meetings for free</a></div>
-                <p class="q-note">Students from underrepresented minorities, women and neurodivergent students are especially encouraged to apply.</p>
+            <div class="p-head">
+                <div class="p-intro">
+                    <p class="p-mark">Sherafati Lab</p>
+                    <h1>Semester-long research internships</h1>
+                    <p class="p-lede">Be part of something better. Join my lab for one semester, and a community of science and research lovers for life.</p>
+                    <p class="p-note">Students from underrepresented minorities, women and neurodivergent students are especially encouraged to apply.</p>
+                </div>
+                <aside class="p-facts" aria-label="At a glance">
+                    <dl>
+                        <div><dt>Length</dt><dd>One semester, 12 weeks</dd></div>
+                        <div><dt>Format</dt><dd>One-on-one, online, one session a week</dd></div>
+                        <div><dt>Next start</dt><dd id="next-start">Winter 2027, Jan 11</dd></div>
+                        <div><dt>For</dt><dd>High school and college students</dd></div>
+                        <div><dt>Outcome</dt><dd>A first-author paper and a recommendation letter</dd></div>
+                        <div><dt>Tuition</dt><dd>Shared on a free 20-minute call</dd></div>
+                    </dl>
+                    <div class="p-cta"><a class="l-btn" href="#apply">Apply</a><a class="l-btn ghost" href="#community">Free lab meeting</a></div>
+                </aside>
             </div>
         </section>
 
@@ -182,7 +194,7 @@
         opts.push({t:start,o:s+' '+start.getFullYear()+' ('+f(start)+' – '+f(end)+')'});
         if(!soon||start<soon.start)soon={c,start};
       });
-      if(soon){soon.c.classList.add('next');soon.c.querySelector('.tag').hidden=false;}
+      if(soon){soon.c.classList.add('next');soon.c.querySelector('.tag').hidden=false;const ns=document.getElementById('next-start');if(ns)ns.textContent=soon.c.dataset.s+' '+soon.start.getFullYear()+', '+f(soon.start);}
       sel.innerHTML='<option value="">Choose…</option>'+opts.sort((a,b)=>a.t-b.t).map(x=>'<option>'+x.o+'</option>').join('');
     })();
     </script>
