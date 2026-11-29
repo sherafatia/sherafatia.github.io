@@ -180,3 +180,6 @@ body.lab{--ink:#141414;--indigo:#24418F;--teal:#B23A48;--mist:#F3F7EE;--glow:#EE
 .p-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 /* Quieter stats: numbers in a row, no boxes */
 .l-stat{background:none;border:0;border-top:3px solid var(--kc);border-radius:0;padding:12px 0 0}
+/* Quiet the painting: muted color, fades into the page */
+.p-band img{aspect-ratio:4.2/1;filter:saturate(.55) contrast(.92) brightness(1.06);-webkit-mask-image:linear-gradient(to bottom,#000 25%,transparent 100%);mask-image:linear-gradient(to bottom,#000 25%,transparent 100%)}
+@media (prefers-color-scheme:dark){.p-band img{filter:saturate(.5) brightness(.8)}}
