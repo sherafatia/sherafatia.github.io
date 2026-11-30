@@ -4,179 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arefeh Sherafati</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <meta name="description" content="Physicist and computational neuroscientist building optical neuroimaging and AI tools to study the brain.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hub.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <h1>Arefeh Sherafati</h1>
+<body class="hub">
+<div class="hub-wrap">
+    <header class="hub-nav">
+        <a class="home" href="index.html">Arefeh Sherafati</a>
+        <nav aria-label="Main">
             <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#research">Research</a></li>
-                <li><a href="mentoring.html">Mentorship</a></li>
+                <li><a href="research.html#about">About</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="lab.html">Mentorship</a></li>
+                <li><a href="consulting.html">Consulting</a></li>
+                <li><a href="https://substack.com/@arefehsherafati" target="_blank" rel="noopener">Writing</a></li>
                 <li><a href="cv.html">CV</a></li>
-                <li><a href="tt.html">Table Tennis</a></li>
-                <!-- <li><a href="#connect">Connect</a></li> -->
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
-    
-    <main>
-        <!-- <section class="hero-container">
-            <div class="hero-image">
-                <div class="image-caption">Composition VIII, Wassily Kandinsky 1923</div>
+
+    <main style="display:grid;gap:40px">
+        <section class="hub-top">
+            <div>
+                <h1>Arefeh Sherafati</h1>
+                <p>Physicist, Computational Neuroscientist.<br>I build light-based brain imaging and AI tools, and I mentor young researchers.</p>
             </div>
+            <img src="images/arefeh.jpg" alt="Portrait of Arefeh Sherafati">
         </section>
-         -->
-        <section id="about">
-            <div class="about-container">
 
-                <!-- Left side: About text -->
-                <div class="about-text">
-                    <h2>About</h2>
-                    <p>Hello! I'm Arefeh Sherafati. I'm a scientist working at the intersection of physics, neuroscience, and artificial intelligence.</p>
-
-                    <p>I'm currently a Research Scientist at St. Jude Children's Research Hospital, where I develop optical neuroimaging methods to study brain function in children with serious and complex conditions. I also advise early-stage neurotechnology and digital-health startups on scientific strategy, AI product development, and turning research into fundable, clinically relevant roadmaps.</p>
-
-                    <p>Alongside my research, I mentor students and early-career scientists, one-on-one and in small groups, in computational neuroscience, AI, and data science, helping them design real research projects and publish peer-reviewed papers.</p>
-
-                    <p>Previously, I completed postdoctoral training at the University of California, San Francisco, where I led a collaboration with the Allen Institute for Brain Science to open-source the largest calcium-imaging dataset to date from the mouse primary visual cortex. I was also a 2023 Grand Prize Runner-Up in the Vesuvius Challenge, using deep learning to help read ancient Herculaneum scrolls.</p>
-
-                    <p>Before that, I earned my Ph.D. in physics and completed two years of postdoctoral training at Washington University in St. Louis, developing computational methods for a novel neurotechnology called high-density diffuse optical tomography (HD-DOT). Earlier, I obtained an M.S. in gravitational physics.</p>
-                </div>
-
-                <!-- Right side: Image + links -->
-                    <div class="about-side">
-                    <img src="./images/arefeh.jpg" alt="Arefeh Sherafati" class="profile-photo">
-                        <p class="email-contact">
-                            <a href="contact.html">Contact Me</a>
-                        </p>                    <div class="connect-links">
-                        <a href="https://scholar.google.com/citations?user=jHe0WysAAAAJ&hl=en" target="_blank" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/arefeh-sherafati/" target="_blank" title="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://www.researchgate.net/profile/Arefeh-Sherafati?ev=hdr_xprf" target="_blank" title="ResearchGate">
-                            <i class="fab fa-researchgate"></i>
-                        </a>
-                        <a href="https://x.com/sherafatia" target="_blank" title="Twitter">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                    </div>
-                </div>
+        <section aria-labelledby="areas">
+            <h2 id="areas">Areas</h2>
+            <div class="tiles">
+                <a class="tile" href="research.html#optical"><img src="images/lang_dot.png" alt=""><div class="t"><b>Optical neuroimaging</b><span>HD-DOT and fNIRS: seeing the brain with light</span></div></a>
+                <a class="tile" href="research.html#ai"><img src="images/v1dd.png" alt=""><div class="t"><b>Neuro-AI</b><span>Models of vision, decoding and the brain</span></div></a>
+                <a class="tile" href="research.html#ai"><img src="images/patch_aggregation.png" alt=""><div class="t"><b>Reading Herculaneum scrolls</b><span>Micro-CT scans + AI · Vesuvius Challenge runner-up</span></div></a>
+                <a class="tile" href="research.html#neurotech"><img src="images/wearable_dot.png" alt=""><div class="t"><b>Neurotechnology</b><span>Wearable and portable brain imaging</span></div></a>
+                <a class="tile" href="consulting.html"><img src="images/tile-consulting.svg" alt=""><div class="t"><b>Consulting</b><span>Neurotech and neuro-AI advice for companies</span></div></a>
+                <a class="tile hl" href="lab.html"><img src="images/tile-mentorship.svg" alt=""><div class="t"><b>Mentorship</b><span>Research mentorship with me, from question to paper →</span></div></a>
             </div>
         </section>
 
-        <section id="research">
-            <h2>Research Highlights</h2>
-            <div class="projects-container">
-                <div class="project-box">
-                    <img src="./images/patch_aggregation.png" alt="Analysis of patch aggregation methods in ink detection">
-                    <h3>Analysis of patch aggregation methods in ink detection</h3>
-                    <a href="https://github.com/lschlessinger1/vesuvius-patch-agg-analysis/blob/main/Analysis_of_patch_aggregation_methods_in_ink_detection.pdf">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/vesuvius.png" alt="Vesuvius Challenge 2023 Grand Prize Runner Up">
-                    <h3>Vesuvius Challenge 2023 Grand Prize Runner Up</h3>
-                    <a href="https://github.com/lschlessinger1/vesuvius-grand-prize-submission">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/v1dd.png" alt="V1 Deep Dive">
-                    <h3>V1 Deep Dive</h3>
-                    <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jHe0WysAAAAJ&sortby=pubdate&citation_for_view=jHe0WysAAAAJ:O3NaXMp0MMsC">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/gvtd.png" alt="Separating Signal from Noise in High-Density Diffuse Optical Tomography">
-                    <h3>Separating signal from Noise in high-density diffuse optical tomography</h3>
-                    <a href="https://www.proquest.com/openview/132f2525080c9342abdf4e3a33d8dc5f/1?pq-origsite=gscholar&cbl=44156">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/thesis.jpg" alt="Global motion detection and censoring in high-density diffuse optical tomography">
-                    <h3>Global motion detection and censoring in high-density diffuse optical tomography</h3>
-                    <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.25111">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/fresh.png" alt="The fNIRS Reproducibility Study Hub (FRESH)">
-                    <h3>The fNIRS Reproducibility Study Hub (FRESH)</h3>
-                    <a href="https://osf.io/preprints/metaarxiv/pc6x8_v1">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/goodbadugly.jpg" alt="A high-density diffuse optical tomography dataset of naturalistic viewing">
-                    <h3>A high-density diffuse optical tomography dataset of naturalistic viewing</h3>
-                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10659362/">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/dbs_dot.png" alt="Mapping deep brain stimulation's impact on cortical networks">
-                    <h3>Mapping deep brain stimulation's impact on cortical networks</h3>
-                    <a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11226/112260A/Mapping-deep-brain-stimulations-impact-on-cortical-networks-using-high/10.1117/12.2546903.short">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/ci_dot.png" alt="Prefrontal cortex supports speech perception in listeners with cochlear implants">
-                    <h3>Prefrontal cortex supports speech perception in listeners with cochlear implants</h3>
-                    <a href="https://elifesciences.org/articles/75323">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/wearable_dot.png" alt="Wearable high-density diffuse optical tomography (WHD-DOT)">
-                    <h3>Wearable high-density diffuse optical tomography (WHD-DOT)</h3>
-                    <a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11629/116291T/Wearable-high-density-diffuse-optical-tomography-WHD-DOT-instrument-for/10.1117/12.2579116.short">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/lang_dot.png" alt="Mapping cortical activations underlying covert and overt language production">
-                    <h3>Mapping cortical activations underlying covert and overt language production</h3>
-                    <a href="https://www.sciencedirect.com/science/article/pii/S1053811923003415">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/decoding_dot.png" alt="Decoding Visual Information from High Density Diffuse Optical Tomography Neuroimaging Data">
-                    <h3>Decoding Visual Information from High Density Diffuse Optical Tomography Neuroimaging Data</h3>
-                    <a href="https://www.sciencedirect.com/science/article/pii/S1053811920310016">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/youth_dot.png" alt="Mapping brain function in adults and young children during naturalistic viewing">
-                    <h3>Mapping brain function in adults and young children during naturalistic viewing</h3>
-                    <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.26684">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/stroke_dot.png" alt="Bedside diffuse optical tomography of disrupted brain connectivity during acute stroke">
-                    <h3>Bedside diffuse optical tomography of disrupted brain connectivity during acute stroke</h3>
-                    <a href="https://www.researchsquare.com/article/rs-107369/v1">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/asd_dot.png" alt="Mapping neural correlates of biological motion perception in autistic children ">
-                    <h3>Mapping neural correlates of biological motion perception in autistic children </h3>
-                    <a href="https://link.springer.com/article/10.1186/s13229-024-00614-4">Learn More</a>
-                </div>
-                <div class="project-box">
-                    <img src="./images/cali_dot.png" alt="Portable, field-based neuroimaging">
-                    <h3>Portable, field-based neuroimaging</h3>
-                    <a href="https://www.sciencedirect.com/science/article/pii/S1053811920300288">Learn More</a>
-                </div>
+        <section aria-labelledby="recent">
+            <h2 id="recent">Recent</h2>
+            <div class="recent">
+                <div class="item"><time>2026</time><a href="https://arefehsherafati.substack.com/p/the-symbol-i-fell-in-love-with" target="_blank" rel="noopener">∇: The symbol I fell in love with<small>Essay · Substack</small></a></div>
+                <div class="item"><time>2026</time><a href="mentoring.html">Student paper: frontostriatal circuits and executive function in childhood ADHD<small>Mentorship</small></a></div>
+                <div class="item"><time>2024</time><a href="https://link.springer.com/article/10.1186/s13229-024-00614-4" target="_blank" rel="noopener">Mapping biological motion perception in autistic children with HD-DOT<small>Research · Molecular Autism</small></a></div>
+                <div class="item"><time>2024</time><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jHe0WysAAAAJ&sortby=pubdate&citation_for_view=jHe0WysAAAAJ:O3NaXMp0MMsC" target="_blank" rel="noopener">V1 Deep Dive: open-sourcing the largest calcium-imaging dataset of mouse visual cortex<small>Neuro-AI · with the Allen Institute</small></a></div>
+                <div class="item"><time>2023</time><a href="https://github.com/lschlessinger1/vesuvius-grand-prize-submission" target="_blank" rel="noopener">Vesuvius Challenge Grand Prize, runner-up<small>Award · micro-CT scans + AI to read Herculaneum scrolls</small></a></div>
             </div>
         </section>
-
-        <!-- <section id="connect">
-            <h2>Connect</h2>
-            <div class="social-links">
-                <a href="https://scholar.google.com/citations?user=jHe0WysAAAAJ&hl=en" target="_blank" title="Google Scholar">
-                    <i class="fas fa-graduation-cap"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/arefeh-sherafati/" target="_blank" title="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://www.researchgate.net/profile/Arefeh-Sherafati?ev=hdr_xprf" target="_blank" title="ResearchGate">
-                    <i class="fab fa-researchgate"></i>
-                </a>
-                <a href="https://x.com/sherafatia" target="_blank" title="Twitter">
-                    <i class="fab fa-twitter"></i>
-                </a>
-            </div>
-        </section> -->
-        
     </main>
-    
-    <footer>
-        <p>© 2025 Arefeh Sherafati</p>
+
+    <footer class="hub-foot">
+        <a href="cv.html">CV</a>
+        <a href="https://scholar.google.com/citations?user=jHe0WysAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/arefeh-sherafati/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/sherafatia" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://substack.com/@arefehsherafati" target="_blank" rel="noopener">Substack</a>
+        <a href="tt.html">Beyond the lab: table tennis</a>
+        <span>© 2026 Arefeh Sherafati</span>
     </footer>
+</div>
 </body>
 </html>
