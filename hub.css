@@ -1,7 +1,7 @@
 /* Research-hub layout for the homepage and research page */
 /* Palette sampled from Wassily Kandinsky, Yellow-Red-Blue (1925): violet, yellow, red, cobalt blue */
-:root{--bg:#FFFFFF;--fg:#141414;--soft:#585D58;--line:#E6E8E3;--tile:#FFFFFF;--accent:#24418F;--accent2:#B23A48;--k-blue:#24418F;--k-yellow:#B23A48;--k-red:#F5C400;--k-green:#4E8B5F;--k-violet:#4E8B5F}
-@media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#F3F0E8;--soft:#AAA69C;--line:#2E2C28;--tile:#1C1B19;--accent:#8FA8F5;--accent2:#F07A86;--k-blue:#8FA8F5;--k-yellow:#F07A86;--k-red:#FFD43B;--k-green:#7BC08E;color-scheme:dark}}
+:root{--bg:#FFFFFF;--fg:#16181D;--soft:#5E636B;--line:#E3E4E6;--tile:#FFFFFF;--accent:#1F3A93;--accent2:#1F3A93;--k-blue:#1F3A93;--k-yellow:#1F3A93;--k-red:#1F3A93;--k-green:#1F3A93;--k-violet:#1F3A93;--s-spring:#5B8A4E;--s-summer:#B5473F;--s-fall:#B8862B;--s-winter:#3E64A8}
+@media (prefers-color-scheme:dark){:root{--bg:#121314;--fg:#ECEDEF;--soft:#A2A6AD;--line:#2B2D30;--tile:#1B1C1E;--accent:#8FA6F0;--accent2:#8FA6F0;--k-blue:#8FA6F0;--k-yellow:#8FA6F0;--k-red:#8FA6F0;--k-green:#8FA6F0;--k-violet:#8FA6F0;--s-spring:#86B878;--s-summer:#E08378;--s-fall:#E0B45A;--s-winter:#8FA6F0;color-scheme:dark}}
 *{box-sizing:border-box}
 body.hub{margin:0;background:var(--bg);color:var(--fg);font-family:"Jost",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55}
 .hub a{color:inherit}
@@ -11,7 +11,7 @@ body.hub{margin:0;background:var(--bg);color:var(--fg);font-family:"Jost",system
 .hub-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:20px;flex-wrap:wrap}
 .hub-nav ul a{text-decoration:none;color:var(--soft)}
 .hub-nav ul a:hover,.hub-nav ul a[aria-current]{color:var(--accent)}
-.hub-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;padding-bottom:24px;border-bottom:6px solid;border-image:linear-gradient(90deg,var(--k-green) 0 25%,var(--k-yellow) 25% 50%,var(--k-red) 50% 75%,var(--k-blue) 75%) 1}
+.hub-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;padding-bottom:24px;border-bottom:1px solid var(--line)}
 .hub-top h1{font-family:"Jost",system-ui,sans-serif;font-weight:500;letter-spacing:-.02em;font-size:clamp(34px,5.4vw,52px);margin:0;line-height:1.05}
 .hub-top p{margin:10px 0 0;color:var(--soft);font-size:19px;max-width:54ch}
 .hub-top img{width:150px;height:150px;border-radius:50%;object-fit:cover}
@@ -90,7 +90,7 @@ body.hub{margin:0;background:var(--bg);color:var(--fg);font-family:"Jost",system
 #form-status{font-size:15px}
 
 /* Four-color pattern on tiles */
-.tile{border-top:5px solid var(--kc,var(--accent))}
+.tile{border-top:1px solid var(--line)}
 .tiles .tile:nth-child(4n+1){--kc:var(--k-green)}.tiles .tile:nth-child(4n+2){--kc:var(--k-yellow)}.tiles .tile:nth-child(4n+3){--kc:var(--k-red)}.tiles .tile:nth-child(4n){--kc:var(--k-blue)}
-.tile.hl{border:2px solid var(--k-red);border-top:5px solid var(--k-red)}
+.tile.hl{border:1.5px solid var(--accent)}
 .hub h2{font-family:"Jost",system-ui,sans-serif;font-weight:500}
