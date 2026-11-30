@@ -1,7 +1,7 @@
 /* Research-hub layout for the homepage and research page */
 /* Palette sampled from Wassily Kandinsky, Yellow-Red-Blue (1925): violet, yellow, red, cobalt blue */
-:root{--bg:#FFFFFF;--fg:#16181D;--soft:#5E636B;--line:#E3E4E6;--tile:#FFFFFF;--accent:#1F3A93;--accent2:#1F3A93;--k-blue:#1F3A93;--k-yellow:#1F3A93;--k-red:#1F3A93;--k-green:#1F3A93;--k-violet:#1F3A93;--s-spring:#5B8A4E;--s-summer:#B5473F;--s-fall:#B8862B;--s-winter:#3E64A8}
-@media (prefers-color-scheme:dark){:root{--bg:#121314;--fg:#ECEDEF;--soft:#A2A6AD;--line:#2B2D30;--tile:#1B1C1E;--accent:#8FA6F0;--accent2:#8FA6F0;--k-blue:#8FA6F0;--k-yellow:#8FA6F0;--k-red:#8FA6F0;--k-green:#8FA6F0;--k-violet:#8FA6F0;--s-spring:#86B878;--s-summer:#E08378;--s-fall:#E0B45A;--s-winter:#8FA6F0;color-scheme:dark}}
+:root{--bg:#FFFFFF;--fg:#16181D;--soft:#5E636B;--line:#E3E4E6;--tile:#FFFFFF;--accent:#1F3A93;--accent2:#1F3A93;--k-blue:#1F3A93;--k-yellow:#1F3A93;--k-red:#1F3A93;--k-green:#1F3A93;--k-violet:#1F3A93}
+@media (prefers-color-scheme:dark){:root{--bg:#121314;--fg:#ECEDEF;--soft:#A2A6AD;--line:#2B2D30;--tile:#1B1C1E;--accent:#8FA6F0;--accent2:#8FA6F0;--k-blue:#8FA6F0;--k-yellow:#8FA6F0;--k-red:#8FA6F0;--k-green:#8FA6F0;--k-violet:#8FA6F0;color-scheme:dark}}
 *{box-sizing:border-box}
 body.hub{margin:0;background:var(--bg);color:var(--fg);font-family:"Jost",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55}
 .hub a{color:inherit}

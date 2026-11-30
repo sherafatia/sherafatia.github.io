@@ -254,7 +254,6 @@ body.lab{--ink:#16181D;--indigo:#1F3A93;--teal:#1F3A93;--mist:#F6F7F9;--glow:#EE
 .sr span{font-size:13px;color:var(--ink)}
 
 /* ---- Lapis system: white + ink + gray, one accent; seasons only as small dots ---- */
-.sp{--dot:var(--s-spring)}.su{--dot:var(--s-summer)}.fa{--dot:var(--s-fall)}.wi{--dot:var(--s-winter)}
 .season,.sp,.su,.fa,.wi{--c:var(--accent)}
 .season{border-radius:12px}
 .season::before{inset:20px auto auto 18px;width:8px;height:8px;border-radius:50%;background:var(--dot)}
@@ -273,3 +272,5 @@ body.lab{--ink:#16181D;--indigo:#1F3A93;--teal:#1F3A93;--mist:#F6F7F9;--glow:#EE
 .lu-hero{grid-template-columns:minmax(0,1fr)}
 .lu-hero > *:first-child{max-width:760px}
 .sr{border-left:1px solid var(--line)}
+.season::before{display:none}
+.season small{padding-left:0;color:var(--accent);font-weight:600}
